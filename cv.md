@@ -4,6 +4,6 @@
 
 layout: default
 ---
-Last updated July 24th, 2025.
+Last updated December 17th, 2026.
 
-<iframe src="https://ndennler.github.io/assets/docs/DennlerCVJuly24.pdf#navpanes=0&toolbar=0" width="100%" height="700vh"></iframe>
+<iframe src="https://ndennler.github.io/assets/docs/DennlerCVDec17.pdf#navpanes=0&toolbar=0" width="100%" height="700vh"></iframe>

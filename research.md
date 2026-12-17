@@ -3,6 +3,35 @@ layout: work
 title: 
 slug: /work
 items:
+    - title: "What If? Counterfactual Simulation for Sample-Efficient Visual Reward Learning"
+      image:
+        src: /assets/img/work/cover.png
+        alt: Diagram of a world model turning a demonstration of carrying a kettle high into a counterfactual where the kettle is carried low.
+      authors: Minyoung Hwang, Yiran Tao, Jisang Park, <b>Nathaniel Dennler</b>, Andreea Bobu
+      conference: International Conference on Learning Representations (ICLR)
+      date: 2027-04-26
+      tags: Physical
+
+    - title: "Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots"
+      image:
+        src: /assets/img/work/robomorphic.png
+        alt: Four robots arranged by increasing robot-likeness score, from Moxie at 57 to Toro at 100.
+      authors: <b>Nathaniel Dennler</b>, Andreea Bobu, Filipa Correia
+      conference: ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+      date: 2027-03-08
+      tags: Design
+
+    - title: "Flexible Language-Guided Representation Editing for Adaptive Robot Behavior"
+      image:
+        src: /assets/img/work/flex.png
+        alt: Diagram of FLEX adding, generalizing, and masking features from language corrections before optimizing a reward from demonstrations.
+      authors: Audrey Lee, <b>Nathaniel Dennler</b>, Ilia Sucholutsky, Andreea Bobu
+      conference: Conference on Robot Learning (CoRL)
+      date: 2026-11-09
+      tags: Physical
+      website: https://mit-clear-lab.github.io/FLEX/
+      paper: https://arxiv.org/abs/2610.28893
+
     - title: "QuickLAP: Quick Language-Action Preference Learning for Semi-Autonomous Agents"
       image:
         src: /assets/img/work/quicklap.png
@@ -36,6 +65,17 @@ items:
       website: https://mit-clear-lab.github.io/GIFT/
       paper: https://arxiv.org/abs/2603.22574
 
+    - title: "Improving through Interaction: Searching Behavioral Representation Spaces with CMA-ES-IG"
+      image:
+        src: /assets/img/work/cmaesig_jaco.png
+        alt: JACO robot arm shown at several points along a handover trajectory.
+      authors: <b>Nathaniel Dennler</b>, Zhonghao Shi, Yiran Tao, Andreea Bobu, Stefanos Nikolaidis, Maja Matarić
+      conference: ICRA Workshop on Bridging the Gap between Robot Learning and Human-Robot Interaction
+      date: 2026-06-01
+      tags: Physical,Social
+      website: https://github.com/interaction-lab/CMA-ES-IG
+      paper: https://arxiv.org/abs/2603.09011
+
     - title: "Crocheted Capacitive Touch Sensors for Soft Reconfigurable Interfaces"
       image:
         src: /assets/img/work/crochetedskin.gif
@@ -54,7 +94,7 @@ items:
       conference: International Symposium on Experimental Robotics (ISER)
       date: 2025-07-06
       tags: Social
-      paper: https://arxiv.org/pdf/2505.04583
+      paper: https://arxiv.org/abs/2506.20566
 
     - title: "Modeling Personalized Difficulty of Rehabilitation Exercises Using Causal Trees"
       image:
