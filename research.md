@@ -20,6 +20,8 @@ items:
       conference: ACM/IEEE International Conference on Human-Robot Interaction (HRI)
       date: 2027-03-08
       tags: Design
+      website: https://ndennler.github.io/ROMO-Dataset/
+      paper: /assets/docs/ROMO-preprint.pdf
 
     - title: "Flexible Language-Guided Representation Editing for Adaptive Robot Behavior"
       image:
@@ -31,6 +33,7 @@ items:
       tags: Physical
       website: https://mit-clear-lab.github.io/FLEX/
       paper: https://arxiv.org/abs/2610.28893
+      video: https://www.youtube.com/watch?v=OYr-azG42GY
 
     - title: "QuickLAP: Quick Language-Action Preference Learning for Semi-Autonomous Agents"
       image:
@@ -116,6 +119,7 @@ items:
       date: 2024-10-01
       tags: Social,Tool
       paper: https://dl.acm.org/doi/10.1145/3672539.3686747
+      video: https://www.youtube.com/watch?v=6XCySZ2VXCE
       website: https://pylips.readthedocs.io/
 
     - title: A metric for characterizing the arm nonuse workspace in poststroke individuals using a robot arm
@@ -135,10 +139,10 @@ items:
       authors: <b>Nathaniel Dennler</b>, Changxiao Ruan, Jessica Hadiwijoyo, Brenna Chen, Stefanos Nikolaidis, Maja J. Matarić
       conference: 2023 ACM Transactions on Human-Robot Interaction
       date: 2023-1-01
-      tags: Design,Tool
+      tags: Design,Tool,Award
+      award: Editor's Pick
       website: https://interaction-lab.github.io/robot-metaphors/
       paper: https://dl.acm.org/doi/10.1145/3550489
-      video: http://example.com/design_metaphors_video.mp4
 
     - title: "Designing Identity: The Role of Voice, Clothing, and Task on Robot Gender Perception"
       image:
