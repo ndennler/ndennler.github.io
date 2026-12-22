@@ -70,8 +70,8 @@ items:
 
     - title: "Improving through Interaction: Searching Behavioral Representation Spaces with CMA-ES-IG"
       image:
-        src: /assets/img/work/cmaesig_jaco.png
-        alt: JACO robot arm shown at several points along a handover trajectory.
+        src: /assets/img/work/cmaesig_algorithm.gif
+        alt: Animation of CMA-ES-IG sampling, diversifying, ranking, and adapting toward a user's preferred behavior, interleaved with illustrative clips of a JACO arm handing over a cup.
       authors: <b>Nathaniel Dennler</b>, Zhonghao Shi, Yiran Tao, Andreea Bobu, Stefanos Nikolaidis, Maja Matarić
       conference: ICRA Workshop on Bridging the Gap between Robot Learning and Human-Robot Interaction
       date: 2026-06-01
